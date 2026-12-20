@@ -1,0 +1,15 @@
+{
+  "oldf3.midnightconfig.title": "OldF3 Config",
+  "oldf3.midnightconfig.margin": "Margin",
+  "oldf3.midnightconfig.margin.tooltip": "Distance from the screen edge.",
+  "oldf3.midnightconfig.textSize": "Text Size",
+  "oldf3.midnightconfig.textSize.tooltip": "Scale multiplier for the debug overlay text.",
+  "oldf3.midnightconfig.backgroundColor": "Background Color",
+  "oldf3.midnightconfig.backgroundColor.tooltip": "Hex RGB color for the debug line background.",
+  "oldf3.midnightconfig.backgroundOpacity": "Background Opacity",
+  "oldf3.midnightconfig.backgroundOpacity.tooltip": "Alpha opacity of the debug line background (0 = transparent, 255 = opaque).",
+  "oldf3.midnightconfig.textColor": "Text Color",
+  "oldf3.midnightconfig.textColor.tooltip": "Hex RGB color for the debug text.",
+  "oldf3.midnightconfig.dropShadow": "Drop Shadow",
+  "oldf3.midnightconfig.dropShadow.tooltip": "Render a drop shadow behind the debug text."
+}

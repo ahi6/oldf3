@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "oldf3",
+  "version": "${version}",
+  "name": "Old F3",
+  "description": "Restores the pre-26.4 style of F3 menu",
+  "authors": [
+    "ahi6"
+  ],
+  "license": "EUPL-1.2",
+  "icon": "assets/oldf3/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.pages.ahi.oldf3.client.OldF3Client"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "oldf3.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

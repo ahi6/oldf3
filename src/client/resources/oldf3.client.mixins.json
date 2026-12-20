@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "dev.pages.ahi.oldf3.client.mixin",
+  "plugin": "dev.pages.ahi.oldf3.client.mixin.OldF3MixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "DebugGroupContentsMixin",
+    "DebugScreenOverlayAccessor",
+    "DebugScreenOverlayMixin",
+    "compat.sodium.ClassicDebugDisplayerSodiumMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
