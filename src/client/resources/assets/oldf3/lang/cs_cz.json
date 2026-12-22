@@ -1,0 +1,15 @@
+{
+  "oldf3.midnightconfig.title": "Nastavení OldF3",
+  "oldf3.midnightconfig.margin": "Okraj",
+  "oldf3.midnightconfig.margin.tooltip": "Vzdálenost od okraje obrazovky.",
+  "oldf3.midnightconfig.textSize": "Velikost textu",
+  "oldf3.midnightconfig.textSize.tooltip": "Měřítko textu F3 obrazovky.",
+  "oldf3.midnightconfig.backgroundColor": "Barva pozadí",
+  "oldf3.midnightconfig.backgroundColor.tooltip": "RGB barva pozadí řádků F3 obrazovky.",
+  "oldf3.midnightconfig.backgroundOpacity": "Průhlednost pozadí",
+  "oldf3.midnightconfig.backgroundOpacity.tooltip": "Průhlednost pozadí řádků F3 obrazovky (0 = průhledné, 255 = neprůhledné).",
+  "oldf3.midnightconfig.textColor": "Barva textu",
+  "oldf3.midnightconfig.textColor.tooltip": "RGB barva textu F3 obrazovky.",
+  "oldf3.midnightconfig.dropShadow": "Stín textu",
+  "oldf3.midnightconfig.dropShadow.tooltip": "Vykreslovat stín za textem F3 obrazovky."
+}
