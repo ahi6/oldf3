@@ -1,5 +1,7 @@
 # Old F3
 
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/classic-f3)](https://modrinth.com/project/classic-f3)
+
 Restores the classic pre-26.3 F3 debug overlay layout on Minecraft 26.4+ (Fabric, client-side).
 
 Some mods that inject into the F3 menu may be incompatible with this mod. Report such cases to the Github issue tracker.
